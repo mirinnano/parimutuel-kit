@@ -1,0 +1,8 @@
+[package]
+name = "joint-kelly"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Joint Kelly allocation for overlapping bets on the same event (maximises expected log growth)"
+
+[dependencies]

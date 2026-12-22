@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["crates/joint-kelly", "crates/order-prob", "crates/hash-ledger", "crates/edge-monitor"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+publish = false

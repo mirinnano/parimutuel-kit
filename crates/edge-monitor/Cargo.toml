@@ -1,0 +1,8 @@
+[package]
+name = "edge-monitor"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Threshold rules that flag when a forecast or betting edge weakens; no dependencies"
+
+[dependencies]
